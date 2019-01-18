@@ -26,7 +26,7 @@ $ singularity exec Sing_Image_R.img R
 
 this launches R from the R singularity image Sing_Image_R.img
 
-And so on. Easier way is to just alias the exec line to something easier so noob users don't need to know singularity jargon.
+And so on. Easier way is to just alias the exec line to something easier so new users don't need to know singularity jargon.
 
 
 
